@@ -1,0 +1,39 @@
+# Bytecode and OS metadata
+__pycache__/
+*.py[cod]
+*.elc
+.DS_Store
+
+# Editor, patch, and quarantine temporaries
+*.bak
+*.tmp
+*.done
+*.quarantined
+
+# Regenerable root multi-file packs
+/food_bundle*.txt
+/food_data.txt
+
+# Runtime personal food logs, generated QS exports, charts, and local overrides
+# (Tracked: /data/catalog/usda_branded_catalog.json, /data/catalog/dri_bounds.json,
+#  and /data/fixtures/sample_2026.log)
+/data/logs/
+/data/exports/
+/data/charts/
+/data/portal_bundle/
+/data/catalog/local_override.json
+
+# Option-B Local Shadow & Stage-4 OPSEC Rules
+/data/local
+/data/local/
+
+# Stage-7B Standalone Monorepo-Parity Rules
+*_bundle.txt
+*_bundle_all.txt
+*_data.txt
+*_pack.txt
+*.prev
+*.prev.json
+*~
+.#*
+\#*#

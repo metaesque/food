@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MetaFood DRI Corridor Portal (Port 7712)</title>
+<style>
+:root{--bg:#020617;--panel:#0f172a;--line:#1e293b;--ink:#e2e8f0;--muted:#94a3b8;--accent:#38bdf8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,sans-serif;line-height:1.45}
+.wrap{max-width:1220px;margin:0 auto;padding:20px}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:16px}
+h1{margin:0;font-size:1.35rem}
+.meta{color:var(--muted);font-size:.88rem}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.controls input,.controls select,.controls button{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:6px 10px;font-size:.86rem}
+.controls button{cursor:pointer;border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(460px,1fr));gap:14px;margin-bottom:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px}
+.card img{width:100%;height:auto;display:block}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:900px){.split{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-size:.86rem}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:left}
+th{color:var(--muted)}
+tr.day-row{cursor:pointer}
+tr.day-row:hover{background:#1e293b}
+.mono{font-family:ui-monospace,SFMono-Regular,monospace}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <div>
+      <h1>MetaFood DRI Corridor Portal</h1>
+      <div id="status-line" class="meta">Loading nutrition summary...</div>
+    </div>
+    <div class="controls">
+      <span>Age</span><input id="age-in" type="number" value="57" min="19" max="110" style="width:72px">
+      <span>Sex</span><select id="sex-in"><option value="M" selected>M</option><option value="F">F</option></select>
+      <span>Window</span><input id="win-in" type="number" value="7" min="1" max="30" style="width:64px">
+      <button id="reload-btn" type="button">Refresh</button>
+    </div>
+  </div>
+  <div id="charts-grid" class="grid"></div>
+  <div class="split">
+    <div class="card">
+      <h3>Logged Days</h3>
+      <table><thead><tr><th>Date</th><th>Meals</th><th>kcal</th><th>Protein</th><th>DRI</th></tr></thead><tbody id="days-body"></tbody></table>
+    </div>
+    <div class="card">
+      <h3 id="day-title">Day Detail &amp; Catalog Search</h3>
+      <div id="day-detail" class="meta">Click any day row to inspect meals.</div>
+      <hr style="border:0;border-top:1px solid #1e293b;margin:12px 0">
+      <div class="controls" style="margin-bottom:8px">
+        <input id="cat-q" type="text" placeholder="Search USDA / branded / recipe..." style="flex:1">
+        <button id="cat-btn" type="button">Search</button>
+      </div>
+      <table><thead><tr><th>Slug</th><th>Tier</th><th>Serving</th><th>kcal/100g</th></tr></thead><tbody id="cat-body"></tbody></table>
+    </div>
+  </div>
+</div>
+<script>
+(() => {
+  const qs = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const profileQuery = () => {
+    const a = encodeURIComponent(qs('age-in').value || '57');
+    const s = encodeURIComponent(qs('sex-in').value || 'M');
+    const w = encodeURIComponent(qs('win-in').value || '7');
+    return `age=${a}&sex=${s}&window=${w}`;
+  };
+  async function loadDay(ymd) {
+    const res = await fetch(`/api/days/${encodeURIComponent(ymd)}?${profileQuery()}`);
+    if (!res.ok) return;
+    const data = await res.json();
+    qs('day-title').textContent = `Day ${ymd} (${data.day.location || 'n/a'})`;
+    const meals = (data.day.meals || []).map((m) =>
+      `<div><strong>${esc(m.name)}</strong> ${esc(m.time_hm || '')} - ${Math.round(m.totals.kcal || 0)} kcal, ${(m.totals.protein_g || 0).toFixed(1)}g P</div>`
+    ).join('');
+    qs('day-detail').innerHTML = meals || 'No meals recorded.';
+  }
+  async function loadCatalog() {
+    const q = encodeURIComponent(qs('cat-q').value || '');
+    const res = await fetch(`/api/catalog?q=${q}&limit=12`);
+    if (!res.ok) return;
+    const data = await res.json();
+    qs('cat-body').innerHTML = (data.items || []).map((it) =>
+      `<tr><td class="mono">${esc(it.slug)}</td><td>${esc(it.tier)}</td><td>${it.serving_g}g</td><td>${it.kcal_100g}</td></tr>`
+    ).join('');
+  }
+  async function refresh() {
+    const pq = profileQuery();
+    const [sumRes, daysRes] = await Promise.all([
+      fetch(`/api/summary?${pq}`),
+      fetch(`/api/days?${pq}`),
+    ]);
+    const sum = await sumRes.json();
+    const daysDoc = await daysRes.json();
+    const p = sum.profile || {};
+    qs('status-line').textContent = `Profile ${p.age}${p.sex} (${p.age_band}) | ${sum.day_count} days | DRI ${sum.overall_compliance_pct}% | Port ${sum.port}`;
+    const nuts = sum.default_nutrients || ['kcal', 'protein_g', 'fiber_g'];
+    qs('charts-grid').innerHTML = nuts.map((n) =>
+      `<div class="card"><img src="/api/charts/${encodeURIComponent(n)}.svg?${pq}" alt="${esc(n)} chart"></div>`
+    ).join('');
+    qs('days-body').innerHTML = (daysDoc.days || []).slice().reverse().map((d) =>
+      `<tr class="day-row" data-ymd="${esc(d.date_ymd)}"><td class="mono">${esc(d.date_ymd)}</td><td>${d.meal_count}</td><td>${Math.round(d.totals.kcal || 0)}</td><td>${(d.totals.protein_g || 0).toFixed(1)}g</td><td>${d.compliance_pct}%</td></tr>`
+    ).join('');
+    qs('days-body').querySelectorAll('tr.day-row').forEach((tr) => {
+      tr.addEventListener('click', () => loadDay(tr.dataset.ymd));
+    });
+    if (daysDoc.days && daysDoc.days.length) {
+      loadDay(daysDoc.days[daysDoc.days.length - 1].date_ymd);
+    }
+    loadCatalog();
+  }
+  qs('reload-btn').addEventListener('click', refresh);
+  qs('cat-btn').addEventListener('click', loadCatalog);
+  refresh();
+})();
+</script>
+</body>
+</html>

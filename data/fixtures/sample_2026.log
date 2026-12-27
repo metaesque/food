@@ -1,0 +1,92 @@
+# MetaFood 2026 Sample Nutrition Log (Oct-Dec 2026)
+
+2026-10-05 @ "Lethbridge Home"
+#: Baseline autumn training day
+breakfast % 07:45 @ kitchen
+  #: Post-walk meal
+  protein_oats 100%, +walnuts 28, -chia_seeds 5 #: swapped chia for walnuts
+  milk_whole 200 ml
+lunch % 12:30 @ "Downtown Cafe"
+  food: chicken_plate: chicken_breast 180, brown_rice 160, broccoli 150g, olive_oil 1 tbsp
+dinner % 18:45 @ home
+  salmon_bowl 110%, +spinach 40
+  dark_chocolate_85 20
+
+day: 2026-10-18 @ Calgary
+breakfast % 08:10
+  egg_avocado_toast 100%, +egg 50
+  orange 1 unit
+lunch % 13:05 @ "Eau Claire"
+  lentils_cooked 200, quinoa_cooked 120, kale 65, ev_olive_oil 1 tbsp
+snack % 16:00
+  kirkland_greek_yogurt 170, blueberry 100, almonds 28
+dinner % 19:20
+  steak_sweet_potato 100%, -kerrygold_butter 50%
+
+2026-10-29 @ Hays
+breakfast % 07:30
+  oats 80, optimum_whey 1 scoop, banana 118, pb 1 tbsp
+lunch % 12:15
+  wild_planet_sardines 85, sourdough_bread 100, tomato 120, avocado 80
+dinner % 18:30
+  chicken_breast 6 oz, potato_russet 200, carrot 100, butter 10
+
+2026-11-04 @ "Lethbridge Home"
+#: High-fiber legume day
+breakfast % 08:00
+  berry_smoothie 100%, +chia_seeds 10
+lunch % 12:45
+  black_beans 180, brown_rice 150, avocado 100, tomato 100
+snack % 15:30
+  apple 182, kirkland_peanut_butter 2 tbsp
+dinner % 19:00
+  salmon_atlantic 170, sweet_potato 200, broccoli 150, olive_oil 1 tbsp
+
+day: 2026-11-16 @ Calgary
+meal: breakfast % 07:50 @ hotel
+  cottage_cheese 150, blueberry 120, walnuts 28, quaker_oats 40
+meal: lunch % 12:40
+  tofu_firm 150, white_rice 160, spinach 80, olive_oil 1 tbsp
+meal: preworkout % 16:20
+  rxbar_chocolate 52, banana 100
+meal: dinner % 19:30
+  costco_rotisserie_chicken 180, quinoa_cooked 150, kale 70
+
+2026-11-27 @ "Hays Farm"
+breakfast % 07:15
+  egg 150, dave_killer_bread 90, kerrygold_butter 14, orange 131
+lunch % 12:30
+  salmon_bowl 100%, +avocado 40
+snack % 16:00
+  quest_bar 60, fairlife_milk 240 ml
+dinner % 18:50
+  beef_sirloin 170, potato_russet 180, broccoli 140, olive_oil 2 tsp
+
+2026-12-03 @ Lethbridge
+breakfast % 08:05
+  protein_oats 110%, +bob_red_mill_flax 15
+lunch % 13:00
+  chicken_breast 160, lentils_cooked 160, spinach 70, olive_oil 1 tbsp
+snack % 16:15
+  chobani_zero 170, almonds 28
+dinner % 19:10
+  sardines_canned 85, sweet_potato 220, kale 80, lindt_85 25
+
+2026-12-12 @ "Traver Dam"
+#: Road trip compact cooler meals
+breakfast % 07:40 @ van
+  oats 70, whey_protein 30, peanut_butter 32, blueberry 80
+lunch % 12:50 @ "Traver Dam"
+  cheddar_cheese 40, dave_killer_bread 90, apple 182, walnuts 28
+dinner % 18:40 @ Lethbridge
+  steak_sweet_potato 105%, +spinach 50
+
+2026-12-20 @ "Lethbridge Home"
+breakfast % 08:20
+  berry_smoothie 100%, +oats 40
+lunch % 13:10
+  salmon_atlantic 160, quinoa_cooked 160, broccoli 150, avocado 80
+snack % 16:30
+  dark_chocolate_85 30, almonds 20
+dinner % 19:15
+  chicken_breast 170, black_beans 150, carrot 90, olive_oil 1 tbsp

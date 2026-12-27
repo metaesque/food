@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "name": "food",
+  "port": 7712,
+  "version": "1.0.0",
+  "tag_prefix": "food-v",
+  "version_targets": [],
+  "style": {
+    "module_imports": true,
+    "option_1b": true,
+    "single_sut_tests": true
+  }
+}

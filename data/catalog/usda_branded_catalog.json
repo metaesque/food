@@ -1,0 +1,401 @@
+{
+  "schema_version": 1,
+  "source": "USDA FoodData Central SR Legacy and Foundation Foods + Branded Aliases",
+  "nutrients": {
+    "kcal": "kcal",
+    "protein_g": "g",
+    "carbs_g": "g",
+    "fat_g": "g",
+    "fiber_g": "g",
+    "sugar_g": "g",
+    "sodium_mg": "mg",
+    "potassium_mg": "mg",
+    "calcium_mg": "mg",
+    "iron_mg": "mg",
+    "magnesium_mg": "mg",
+    "zinc_mg": "mg",
+    "vit_a_mcg": "mcg",
+    "vit_c_mg": "mg",
+    "vit_d_mcg": "mcg",
+    "vit_e_mg": "mg",
+    "vit_k_mcg": "mcg",
+    "vit_b12_mcg": "mcg",
+    "folate_mcg": "mcg",
+    "omega3_g": "g"
+  },
+  "usda_foods": {
+    "oats": {
+      "fdc_id": 173904,
+      "name": "Oats, regular and quick, dry",
+      "category": "grain",
+      "default_serving_g": 80.0,
+      "unit_grams": {"cup": 81.0, "tbsp": 5.0},
+      "per_100g": {"kcal": 389, "protein_g": 16.9, "carbs_g": 66.3, "fat_g": 6.9, "fiber_g": 10.6, "sugar_g": 0.0, "sodium_mg": 2, "potassium_mg": 429, "calcium_mg": 54, "iron_mg": 4.7, "magnesium_mg": 177, "zinc_mg": 4.0, "vit_a_mcg": 0, "vit_c_mg": 0, "vit_d_mcg": 0, "vit_e_mg": 0.4, "vit_k_mcg": 2.0, "vit_b12_mcg": 0, "folate_mcg": 56, "omega3_g": 0.11}
+    },
+    "egg": {
+      "fdc_id": 171287,
+      "name": "Egg, whole, cooked",
+      "category": "protein",
+      "default_serving_g": 50.0,
+      "unit_grams": {"unit": 50.0},
+      "per_100g": {"kcal": 155, "protein_g": 12.6, "carbs_g": 1.1, "fat_g": 10.6, "fiber_g": 0.0, "sugar_g": 1.1, "sodium_mg": 124, "potassium_mg": 126, "calcium_mg": 50, "iron_mg": 1.2, "magnesium_mg": 10, "zinc_mg": 1.1, "vit_a_mcg": 149, "vit_c_mg": 0, "vit_d_mcg": 2.2, "vit_e_mg": 1.0, "vit_k_mcg": 0.3, "vit_b12_mcg": 1.1, "folate_mcg": 44, "omega3_g": 0.08}
+    },
+    "chicken_breast": {
+      "fdc_id": 171477,
+      "name": "Chicken breast, roasted, meat only",
+      "category": "protein",
+      "default_serving_g": 150.0,
+      "per_100g": {"kcal": 165, "protein_g": 31.0, "carbs_g": 0.0, "fat_g": 3.6, "fiber_g": 0.0, "sugar_g": 0.0, "sodium_mg": 74, "potassium_mg": 256, "calcium_mg": 15, "iron_mg": 1.0, "magnesium_mg": 29, "zinc_mg": 1.0, "vit_a_mcg": 6, "vit_c_mg": 0, "vit_d_mcg": 0.1, "vit_e_mg": 0.3, "vit_k_mcg": 0.3, "vit_b12_mcg": 0.3, "folate_mcg": 4, "omega3_g": 0.07}
+    },
+    "salmon_atlantic": {
+      "fdc_id": 175168,
+      "name": "Fish, salmon, Atlantic, cooked",
+      "category": "protein",
+      "default_serving_g": 150.0,
+      "per_100g": {"kcal": 206, "protein_g": 22.1, "carbs_g": 0.0, "fat_g": 12.4, "fiber_g": 0.0, "sugar_g": 0.0, "sodium_mg": 61, "potassium_mg": 384, "calcium_mg": 15, "iron_mg": 0.3, "magnesium_mg": 30, "zinc_mg": 0.4, "vit_a_mcg": 69, "vit_c_mg": 3.7, "vit_d_mcg": 13.1, "vit_e_mg": 1.1, "vit_k_mcg": 0.5, "vit_b12_mcg": 2.8, "folate_mcg": 34, "omega3_g": 2.26}
+    },
+    "beef_sirloin": {
+      "fdc_id": 174036,
+      "name": "Beef, top sirloin, lean, broiled",
+      "category": "protein",
+      "default_serving_g": 150.0,
+      "per_100g": {"kcal": 183, "protein_g": 29.8, "carbs_g": 0.0, "fat_g": 6.4, "fiber_g": 0.0, "sugar_g": 0.0, "sodium_mg": 56, "potassium_mg": 370, "calcium_mg": 21, "iron_mg": 2.2, "magnesium_mg": 25, "zinc_mg": 5.3, "vit_a_mcg": 0, "vit_c_mg": 0, "vit_d_mcg": 0.1, "vit_e_mg": 0.4, "vit_k_mcg": 1.6, "vit_b12_mcg": 1.6, "folate_mcg": 9, "omega3_g": 0.04}
+    },
+    "sardines_canned": {
+      "fdc_id": 175139,
+      "name": "Fish, sardine, Atlantic, canned in oil",
+      "category": "protein",
+      "default_serving_g": 85.0,
+      "per_100g": {"kcal": 208, "protein_g": 24.6, "carbs_g": 0.0, "fat_g": 11.5, "fiber_g": 0.0, "sugar_g": 0.0, "sodium_mg": 307, "potassium_mg": 397, "calcium_mg": 382, "iron_mg": 2.9, "magnesium_mg": 39, "zinc_mg": 1.3, "vit_a_mcg": 32, "vit_c_mg": 0, "vit_d_mcg": 4.8, "vit_e_mg": 2.0, "vit_k_mcg": 2.6, "vit_b12_mcg": 8.9, "folate_mcg": 10, "omega3_g": 1.48}
+    },
+    "greek_yogurt": {
+      "fdc_id": 170903,
+      "name": "Yogurt, Greek, plain, nonfat",
+      "category": "dairy",
+      "default_serving_g": 170.0,
+      "unit_grams": {"cup": 245.0, "tbsp": 15.0},
+      "per_100g": {"kcal": 59, "protein_g": 10.2, "carbs_g": 3.6, "fat_g": 0.4, "fiber_g": 0.0, "sugar_g": 3.2, "sodium_mg": 36, "potassium_mg": 141, "calcium_mg": 110, "iron_mg": 0.1, "magnesium_mg": 11, "zinc_mg": 0.5, "vit_a_mcg": 1, "vit_c_mg": 0, "vit_d_mcg": 0.0, "vit_e_mg": 0.0, "vit_k_mcg": 0.0, "vit_b12_mcg": 0.75, "folate_mcg": 7, "omega3_g": 0.0}
+    },
+    "whey_protein": {
+      "fdc_id": 173177,
+      "name": "Whey protein powder isolate",
+      "category": "supplement",
+      "default_serving_g": 30.0,
+      "unit_grams": {"scoop": 30.0, "tbsp": 10.0},
+      "per_100g": {"kcal": 370, "protein_g": 80.0, "carbs_g": 7.0, "fat_g": 2.5, "fiber_g": 0.5, "sugar_g": 3.0, "sodium_mg": 210, "potassium_mg": 500, "calcium_mg": 400, "iron_mg": 0.8, "magnesium_mg": 70, "zinc_mg": 1.0, "vit_a_mcg": 0, "vit_c_mg": 0, "vit_d_mcg": 0, "vit_e_mg": 0, "vit_k_mcg": 0, "vit_b12_mcg": 1.2, "folate_mcg": 10, "omega3_g": 0.0}
+    },
+    "milk_whole": {
+      "fdc_id": 171265,
+      "name": "Milk, whole, 3.25% milkfat",
+      "category": "dairy",
+      "default_serving_g": 244.0,
+      "unit_grams": {"cup": 244.0, "ml": 1.03},
+      "per_100g": {"kcal": 61, "protein_g": 3.2, "carbs_g": 4.8, "fat_g": 3.3, "fiber_g": 0.0, "sugar_g": 5.1, "sodium_mg": 43, "potassium_mg": 132, "calcium_mg": 113, "iron_mg": 0.0, "magnesium_mg": 10, "zinc_mg": 0.4, "vit_a_mcg": 46, "vit_c_mg": 0, "vit_d_mcg": 1.3, "vit_e_mg": 0.1, "vit_k_mcg": 0.3, "vit_b12_mcg": 0.45, "folate_mcg": 5, "omega3_g": 0.08}
+    },
+    "cheddar_cheese": {
+      "fdc_id": 173414,
+      "name": "Cheese, cheddar",
+      "category": "dairy",
+      "default_serving_g": 28.0,
+      "per_100g": {"kcal": 403, "protein_g": 22.9, "carbs_g": 3.1, "fat_g": 33.3, "fiber_g": 0.0, "sugar_g": 0.5, "sodium_mg": 653, "potassium_mg": 76, "calcium_mg": 710, "iron_mg": 0.1, "magnesium_mg": 27, "zinc_mg": 3.6, "vit_a_mcg": 330, "vit_c_mg": 0, "vit_d_mcg": 0.6, "vit_e_mg": 0.7, "vit_k_mcg": 2.4, "vit_b12_mcg": 1.1, "folate_mcg": 27, "omega3_g": 0.36}
+    },
+    "cottage_cheese": {
+      "fdc_id": 173417,
+      "name": "Cheese, cottage, lowfat 2%",
+      "category": "dairy",
+      "default_serving_g": 113.0,
+      "unit_grams": {"cup": 226.0},
+      "per_100g": {"kcal": 81, "protein_g": 10.5, "carbs_g": 4.8, "fat_g": 2.3, "fiber_g": 0.0, "sugar_g": 4.0, "sodium_mg": 321, "potassium_mg": 125, "calcium_mg": 103, "iron_mg": 0.1, "magnesium_mg": 9, "zinc_mg": 0.5, "vit_a_mcg": 68, "vit_c_mg": 0, "vit_d_mcg": 0.0, "vit_e_mg": 0.1, "vit_k_mcg": 0.0, "vit_b12_mcg": 0.47, "folate_mcg": 8, "omega3_g": 0.02}
+    },
+    "tofu_firm": {
+      "fdc_id": 172475,
+      "name": "Tofu, firm, calcium-set",
+      "category": "protein",
+      "default_serving_g": 125.0,
+      "per_100g": {"kcal": 144, "protein_g": 17.3, "carbs_g": 2.8, "fat_g": 8.7, "fiber_g": 2.3, "sugar_g": 0.6, "sodium_mg": 14, "potassium_mg": 237, "calcium_mg": 683, "iron_mg": 2.7, "magnesium_mg": 58, "zinc_mg": 1.6, "vit_a_mcg": 0, "vit_c_mg": 0, "vit_d_mcg": 0, "vit_e_mg": 0.0, "vit_k_mcg": 2.4, "vit_b12_mcg": 0.0, "folate_mcg": 29, "omega3_g": 0.58}
+    },
+    "lentils_cooked": {
+      "fdc_id": 172421,
+      "name": "Lentils, mature seeds, cooked",
+      "category": "legume",
+      "default_serving_g": 150.0,
+      "unit_grams": {"cup": 198.0},
+      "per_100g": {"kcal": 116, "protein_g": 9.0, "carbs_g": 20.1, "fat_g": 0.4, "fiber_g": 7.9, "sugar_g": 1.8, "sodium_mg": 2, "potassium_mg": 369, "calcium_mg": 19, "iron_mg": 3.3, "magnesium_mg": 36, "zinc_mg": 1.3, "vit_a_mcg": 0, "vit_c_mg": 1.5, "vit_d_mcg": 0, "vit_e_mg": 0.1, "vit_k_mcg": 1.7, "vit_b12_mcg": 0.0, "folate_mcg": 181, "omega3_g": 0.04}
+    },
+    "black_beans": {
+      "fdc_id": 173735,
+      "name": "Beans, black, cooked",
+      "category": "legume",
+      "default_serving_g": 150.0,
+      "unit_grams": {"cup": 172.0},
+      "per_100g": {"kcal": 132, "protein_g": 8.9, "carbs_g": 23.7, "fat_g": 0.5, "fiber_g": 8.7, "sugar_g": 0.3, "sodium_mg": 1, "potassium_mg": 355, "calcium_mg": 27, "iron_mg": 2.1, "magnesium_mg": 70, "zinc_mg": 1.1, "vit_a_mcg": 0, "vit_c_mg": 0, "vit_d_mcg": 0, "vit_e_mg": 0.9, "vit_k_mcg": 3.3, "vit_b12_mcg": 0.0, "folate_mcg": 149, "omega3_g": 0.1}
+    },
+    "brown_rice": {
+      "fdc_id": 169704,
+      "name": "Rice, brown, long-grain, cooked",
+      "category": "grain",
+      "default_serving_g": 150.0,
+      "unit_grams": {"cup": 195.0},
+      "per_100g": {"kcal": 123, "protein_g": 2.7, "carbs_g": 25.6, "fat_g": 1.0, "fiber_g": 1.6, "sugar_g": 0.2, "sodium_mg": 4, "potassium_mg": 86, "calcium_mg": 3, "iron_mg": 0.6, "magnesium_mg": 39, "zinc_mg": 0.7, "vit_a_mcg": 0, "vit_c_mg": 0, "vit_d_mcg": 0, "vit_e_mg": 0.2, "vit_k_mcg": 0.2, "vit_b12_mcg": 0.0, "folate_mcg": 9, "omega3_g": 0.01}
+    },
+    "white_rice": {
+      "fdc_id": 168878,
+      "name": "Rice, white, long-grain, cooked",
+      "category": "grain",
+      "default_serving_g": 150.0,
+      "unit_grams": {"cup": 158.0},
+      "per_100g": {"kcal": 130, "protein_g": 2.7, "carbs_g": 28.2, "fat_g": 0.3, "fiber_g": 0.4, "sugar_g": 0.1, "sodium_mg": 1, "potassium_mg": 35, "calcium_mg": 10, "iron_mg": 1.2, "magnesium_mg": 12, "zinc_mg": 0.5, "vit_a_mcg": 0, "vit_c_mg": 0, "vit_d_mcg": 0, "vit_e_mg": 0.0, "vit_k_mcg": 0.0, "vit_b12_mcg": 0.0, "folate_mcg": 58, "omega3_g": 0.01}
+    },
+    "quinoa_cooked": {
+      "fdc_id": 168917,
+      "name": "Quinoa, cooked",
+      "category": "grain",
+      "default_serving_g": 150.0,
+      "unit_grams": {"cup": 185.0},
+      "per_100g": {"kcal": 120, "protein_g": 4.4, "carbs_g": 21.3, "fat_g": 1.9, "fiber_g": 2.8, "sugar_g": 0.9, "sodium_mg": 7, "potassium_mg": 172, "calcium_mg": 17, "iron_mg": 1.5, "magnesium_mg": 64, "zinc_mg": 1.1, "vit_a_mcg": 0, "vit_c_mg": 0, "vit_d_mcg": 0, "vit_e_mg": 0.6, "vit_k_mcg": 0.0, "vit_b12_mcg": 0.0, "folate_mcg": 42, "omega3_g": 0.08}
+    },
+    "sourdough_bread": {
+      "fdc_id": 172687,
+      "name": "Bread, sourdough, whole wheat",
+      "category": "grain",
+      "default_serving_g": 50.0,
+      "unit_grams": {"slice": 50.0},
+      "per_100g": {"kcal": 252, "protein_g": 10.5, "carbs_g": 48.0, "fat_g": 2.5, "fiber_g": 6.0, "sugar_g": 4.0, "sodium_mg": 450, "potassium_mg": 240, "calcium_mg": 60, "iron_mg": 2.5, "magnesium_mg": 70, "zinc_mg": 1.6, "vit_a_mcg": 0, "vit_c_mg": 0, "vit_d_mcg": 0, "vit_e_mg": 0.5, "vit_k_mcg": 2.0, "vit_b12_mcg": 0.0, "folate_mcg": 45, "omega3_g": 0.05}
+    },
+    "sweet_potato": {
+      "fdc_id": 168483,
+      "name": "Sweet potato, baked in skin",
+      "category": "vegetable",
+      "default_serving_g": 180.0,
+      "per_100g": {"kcal": 90, "protein_g": 2.0, "carbs_g": 20.7, "fat_g": 0.2, "fiber_g": 3.3, "sugar_g": 6.5, "sodium_mg": 36, "potassium_mg": 475, "calcium_mg": 38, "iron_mg": 0.7, "magnesium_mg": 27, "zinc_mg": 0.3, "vit_a_mcg": 961, "vit_c_mg": 19.6, "vit_d_mcg": 0, "vit_e_mg": 0.7, "vit_k_mcg": 2.3, "vit_b12_mcg": 0.0, "folate_mcg": 6, "omega3_g": 0.0}
+    },
+    "potato_russet": {
+      "fdc_id": 170050,
+      "name": "Potato, russet, baked with skin",
+      "category": "vegetable",
+      "default_serving_g": 170.0,
+      "per_100g": {"kcal": 97, "protein_g": 2.6, "carbs_g": 21.4, "fat_g": 0.1, "fiber_g": 2.3, "sugar_g": 1.1, "sodium_mg": 10, "potassium_mg": 550, "calcium_mg": 19, "iron_mg": 1.1, "magnesium_mg": 30, "zinc_mg": 0.4, "vit_a_mcg": 1, "vit_c_mg": 8.3, "vit_d_mcg": 0, "vit_e_mg": 0.0, "vit_k_mcg": 2.2, "vit_b12_mcg": 0.0, "folate_mcg": 38, "omega3_g": 0.01}
+    },
+    "broccoli": {
+      "fdc_id": 170379,
+      "name": "Broccoli, raw or steamed",
+      "category": "vegetable",
+      "default_serving_g": 120.0,
+      "unit_grams": {"cup": 91.0},
+      "per_100g": {"kcal": 34, "protein_g": 2.8, "carbs_g": 6.6, "fat_g": 0.4, "fiber_g": 2.6, "sugar_g": 1.7, "sodium_mg": 33, "potassium_mg": 316, "calcium_mg": 47, "iron_mg": 0.7, "magnesium_mg": 21, "zinc_mg": 0.4, "vit_a_mcg": 31, "vit_c_mg": 89.2, "vit_d_mcg": 0, "vit_e_mg": 0.8, "vit_k_mcg": 101.6, "vit_b12_mcg": 0.0, "folate_mcg": 63, "omega3_g": 0.02}
+    },
+    "spinach": {
+      "fdc_id": 168462,
+      "name": "Spinach, raw",
+      "category": "vegetable",
+      "default_serving_g": 60.0,
+      "unit_grams": {"cup": 30.0},
+      "per_100g": {"kcal": 23, "protein_g": 2.9, "carbs_g": 3.6, "fat_g": 0.4, "fiber_g": 2.2, "sugar_g": 0.4, "sodium_mg": 79, "potassium_mg": 558, "calcium_mg": 99, "iron_mg": 2.7, "magnesium_mg": 79, "zinc_mg": 0.5, "vit_a_mcg": 469, "vit_c_mg": 28.1, "vit_d_mcg": 0, "vit_e_mg": 2.0, "vit_k_mcg": 482.9, "vit_b12_mcg": 0.0, "folate_mcg": 194, "omega3_g": 0.14}
+    },
+    "kale": {
+      "fdc_id": 168421,
+      "name": "Kale, raw",
+      "category": "vegetable",
+      "default_serving_g": 65.0,
+      "unit_grams": {"cup": 67.0},
+      "per_100g": {"kcal": 35, "protein_g": 2.9, "carbs_g": 4.4, "fat_g": 1.5, "fiber_g": 4.1, "sugar_g": 0.8, "sodium_mg": 53, "potassium_mg": 348, "calcium_mg": 254, "iron_mg": 1.6, "magnesium_mg": 33, "zinc_mg": 0.4, "vit_a_mcg": 241, "vit_c_mg": 93.4, "vit_d_mcg": 0, "vit_e_mg": 0.7, "vit_k_mcg": 389.6, "vit_b12_mcg": 0.0, "folate_mcg": 62, "omega3_g": 0.18}
+    },
+    "carrot": {
+      "fdc_id": 170393,
+      "name": "Carrots, raw",
+      "category": "vegetable",
+      "default_serving_g": 80.0,
+      "per_100g": {"kcal": 41, "protein_g": 0.9, "carbs_g": 9.6, "fat_g": 0.2, "fiber_g": 2.8, "sugar_g": 4.7, "sodium_mg": 69, "potassium_mg": 320, "calcium_mg": 33, "iron_mg": 0.3, "magnesium_mg": 12, "zinc_mg": 0.2, "vit_a_mcg": 835, "vit_c_mg": 5.9, "vit_d_mcg": 0, "vit_e_mg": 0.7, "vit_k_mcg": 13.2, "vit_b12_mcg": 0.0, "folate_mcg": 19, "omega3_g": 0.0}
+    },
+    "tomato": {
+      "fdc_id": 170457,
+      "name": "Tomatoes, red, ripe, raw",
+      "category": "vegetable",
+      "default_serving_g": 120.0,
+      "per_100g": {"kcal": 18, "protein_g": 0.9, "carbs_g": 3.9, "fat_g": 0.2, "fiber_g": 1.2, "sugar_g": 2.6, "sodium_mg": 5, "potassium_mg": 237, "calcium_mg": 10, "iron_mg": 0.3, "magnesium_mg": 11, "zinc_mg": 0.2, "vit_a_mcg": 42, "vit_c_mg": 13.7, "vit_d_mcg": 0, "vit_e_mg": 0.5, "vit_k_mcg": 7.9, "vit_b12_mcg": 0.0, "folate_mcg": 15, "omega3_g": 0.0}
+    },
+    "avocado": {
+      "fdc_id": 171705,
+      "name": "Avocados, raw",
+      "category": "fruit",
+      "default_serving_g": 100.0,
+      "per_100g": {"kcal": 160, "protein_g": 2.0, "carbs_g": 8.5, "fat_g": 14.7, "fiber_g": 6.7, "sugar_g": 0.7, "sodium_mg": 7, "potassium_mg": 485, "calcium_mg": 12, "iron_mg": 0.6, "magnesium_mg": 29, "zinc_mg": 0.6, "vit_a_mcg": 7, "vit_c_mg": 10.0, "vit_d_mcg": 0, "vit_e_mg": 2.1, "vit_k_mcg": 21.0, "vit_b12_mcg": 0.0, "folate_mcg": 81, "omega3_g": 0.11}
+    },
+    "banana": {
+      "fdc_id": 173944,
+      "name": "Bananas, raw",
+      "category": "fruit",
+      "default_serving_g": 118.0,
+      "unit_grams": {"unit": 118.0},
+      "per_100g": {"kcal": 89, "protein_g": 1.1, "carbs_g": 22.8, "fat_g": 0.3, "fiber_g": 2.6, "sugar_g": 12.2, "sodium_mg": 1, "potassium_mg": 358, "calcium_mg": 5, "iron_mg": 0.3, "magnesium_mg": 27, "zinc_mg": 0.2, "vit_a_mcg": 3, "vit_c_mg": 8.7, "vit_d_mcg": 0, "vit_e_mg": 0.1, "vit_k_mcg": 0.5, "vit_b12_mcg": 0.0, "folate_mcg": 20, "omega3_g": 0.03}
+    },
+    "blueberry": {
+      "fdc_id": 171711,
+      "name": "Blueberries, raw",
+      "category": "fruit",
+      "default_serving_g": 100.0,
+      "unit_grams": {"cup": 148.0},
+      "per_100g": {"kcal": 57, "protein_g": 0.7, "carbs_g": 14.5, "fat_g": 0.3, "fiber_g": 2.4, "sugar_g": 10.0, "sodium_mg": 1, "potassium_mg": 77, "calcium_mg": 6, "iron_mg": 0.3, "magnesium_mg": 6, "zinc_mg": 0.2, "vit_a_mcg": 3, "vit_c_mg": 9.7, "vit_d_mcg": 0, "vit_e_mg": 0.6, "vit_k_mcg": 19.3, "vit_b12_mcg": 0.0, "folate_mcg": 6, "omega3_g": 0.06}
+    },
+    "apple": {
+      "fdc_id": 171688,
+      "name": "Apples, raw, with skin",
+      "category": "fruit",
+      "default_serving_g": 182.0,
+      "unit_grams": {"unit": 182.0},
+      "per_100g": {"kcal": 52, "protein_g": 0.3, "carbs_g": 13.8, "fat_g": 0.2, "fiber_g": 2.4, "sugar_g": 10.4, "sodium_mg": 1, "potassium_mg": 107, "calcium_mg": 6, "iron_mg": 0.1, "magnesium_mg": 5, "zinc_mg": 0.0, "vit_a_mcg": 3, "vit_c_mg": 4.6, "vit_d_mcg": 0, "vit_e_mg": 0.2, "vit_k_mcg": 2.2, "vit_b12_mcg": 0.0, "folate_mcg": 3, "omega3_g": 0.01}
+    },
+    "orange": {
+      "fdc_id": 169097,
+      "name": "Oranges, raw",
+      "category": "fruit",
+      "default_serving_g": 131.0,
+      "unit_grams": {"unit": 131.0},
+      "per_100g": {"kcal": 47, "protein_g": 0.9, "carbs_g": 11.8, "fat_g": 0.1, "fiber_g": 2.4, "sugar_g": 9.4, "sodium_mg": 0, "potassium_mg": 181, "calcium_mg": 40, "iron_mg": 0.1, "magnesium_mg": 10, "zinc_mg": 0.1, "vit_a_mcg": 11, "vit_c_mg": 53.2, "vit_d_mcg": 0, "vit_e_mg": 0.2, "vit_k_mcg": 0.0, "vit_b12_mcg": 0.0, "folate_mcg": 30, "omega3_g": 0.01}
+    },
+    "almonds": {
+      "fdc_id": 170567,
+      "name": "Nuts, almonds, raw",
+      "category": "nut_seed",
+      "default_serving_g": 28.0,
+      "per_100g": {"kcal": 579, "protein_g": 21.2, "carbs_g": 21.6, "fat_g": 49.9, "fiber_g": 12.5, "sugar_g": 4.4, "sodium_mg": 1, "potassium_mg": 733, "calcium_mg": 269, "iron_mg": 3.7, "magnesium_mg": 270, "zinc_mg": 3.1, "vit_a_mcg": 0, "vit_c_mg": 0, "vit_d_mcg": 0, "vit_e_mg": 25.6, "vit_k_mcg": 0.0, "vit_b12_mcg": 0.0, "folate_mcg": 44, "omega3_g": 0.0}
+    },
+    "walnuts": {
+      "fdc_id": 170187,
+      "name": "Nuts, walnuts, English",
+      "category": "nut_seed",
+      "default_serving_g": 28.0,
+      "per_100g": {"kcal": 654, "protein_g": 15.2, "carbs_g": 13.7, "fat_g": 65.2, "fiber_g": 6.7, "sugar_g": 2.6, "sodium_mg": 2, "potassium_mg": 441, "calcium_mg": 98, "iron_mg": 2.9, "magnesium_mg": 158, "zinc_mg": 3.1, "vit_a_mcg": 1, "vit_c_mg": 1.3, "vit_d_mcg": 0, "vit_e_mg": 0.7, "vit_k_mcg": 2.7, "vit_b12_mcg": 0.0, "folate_mcg": 98, "omega3_g": 9.08}
+    },
+    "peanut_butter": {
+      "fdc_id": 172470,
+      "name": "Peanut butter, smooth, unsalted",
+      "category": "nut_seed",
+      "default_serving_g": 32.0,
+      "unit_grams": {"tbsp": 16.0, "tsp": 5.3},
+      "per_100g": {"kcal": 588, "protein_g": 25.1, "carbs_g": 20.0, "fat_g": 50.4, "fiber_g": 6.0, "sugar_g": 9.2, "sodium_mg": 17, "potassium_mg": 649, "calcium_mg": 43, "iron_mg": 1.9, "magnesium_mg": 154, "zinc_mg": 2.9, "vit_a_mcg": 0, "vit_c_mg": 0, "vit_d_mcg": 0, "vit_e_mg": 9.1, "vit_k_mcg": 0.6, "vit_b12_mcg": 0.0, "folate_mcg": 74, "omega3_g": 0.0}
+    },
+    "chia_seeds": {
+      "fdc_id": 170554,
+      "name": "Seeds, chia seeds, dried",
+      "category": "nut_seed",
+      "default_serving_g": 28.0,
+      "unit_grams": {"tbsp": 12.0, "tsp": 4.0},
+      "per_100g": {"kcal": 486, "protein_g": 16.5, "carbs_g": 42.1, "fat_g": 30.7, "fiber_g": 34.4, "sugar_g": 0.0, "sodium_mg": 16, "potassium_mg": 407, "calcium_mg": 631, "iron_mg": 7.7, "magnesium_mg": 335, "zinc_mg": 4.6, "vit_a_mcg": 16, "vit_c_mg": 1.6, "vit_d_mcg": 0, "vit_e_mg": 0.5, "vit_k_mcg": 0.0, "vit_b12_mcg": 0.0, "folate_mcg": 49, "omega3_g": 17.83}
+    },
+    "flaxseed": {
+      "fdc_id": 169414,
+      "name": "Seeds, flaxseed, ground",
+      "category": "nut_seed",
+      "default_serving_g": 15.0,
+      "unit_grams": {"tbsp": 7.0},
+      "per_100g": {"kcal": 534, "protein_g": 18.3, "carbs_g": 28.9, "fat_g": 42.2, "fiber_g": 27.3, "sugar_g": 1.6, "sodium_mg": 30, "potassium_mg": 813, "calcium_mg": 255, "iron_mg": 5.7, "magnesium_mg": 392, "zinc_mg": 4.3, "vit_a_mcg": 0, "vit_c_mg": 0.6, "vit_d_mcg": 0, "vit_e_mg": 0.3, "vit_k_mcg": 4.3, "vit_b12_mcg": 0.0, "folate_mcg": 87, "omega3_g": 22.81}
+    },
+    "olive_oil": {
+      "fdc_id": 171413,
+      "name": "Oil, olive, extra virgin",
+      "category": "fat",
+      "default_serving_g": 14.0,
+      "unit_grams": {"tbsp": 13.5, "tsp": 4.5, "ml": 0.91},
+      "per_100g": {"kcal": 884, "protein_g": 0.0, "carbs_g": 0.0, "fat_g": 100.0, "fiber_g": 0.0, "sugar_g": 0.0, "sodium_mg": 2, "potassium_mg": 1, "calcium_mg": 1, "iron_mg": 0.6, "magnesium_mg": 0, "zinc_mg": 0.0, "vit_a_mcg": 0, "vit_c_mg": 0, "vit_d_mcg": 0, "vit_e_mg": 14.4, "vit_k_mcg": 60.2, "vit_b12_mcg": 0.0, "folate_mcg": 0, "omega3_g": 0.76}
+    },
+    "butter": {
+      "fdc_id": 173410,
+      "name": "Butter, salted",
+      "category": "fat",
+      "default_serving_g": 14.0,
+      "unit_grams": {"tbsp": 14.2, "tsp": 4.7},
+      "per_100g": {"kcal": 717, "protein_g": 0.9, "carbs_g": 0.1, "fat_g": 81.1, "fiber_g": 0.0, "sugar_g": 0.1, "sodium_mg": 643, "potassium_mg": 24, "calcium_mg": 24, "iron_mg": 0.0, "magnesium_mg": 2, "zinc_mg": 0.1, "vit_a_mcg": 684, "vit_c_mg": 0, "vit_d_mcg": 0.0, "vit_e_mg": 2.3, "vit_k_mcg": 7.0, "vit_b12_mcg": 0.17, "folate_mcg": 3, "omega3_g": 0.31}
+    },
+    "dark_chocolate_85": {
+      "fdc_id": 170273,
+      "name": "Chocolate, dark, 70-85% cacao",
+      "category": "treat",
+      "default_serving_g": 30.0,
+      "per_100g": {"kcal": 598, "protein_g": 7.8, "carbs_g": 45.9, "fat_g": 42.6, "fiber_g": 10.9, "sugar_g": 24.0, "sodium_mg": 20, "potassium_mg": 715, "calcium_mg": 73, "iron_mg": 11.9, "magnesium_mg": 228, "zinc_mg": 3.3, "vit_a_mcg": 2, "vit_c_mg": 0, "vit_d_mcg": 0, "vit_e_mg": 0.6, "vit_k_mcg": 7.3, "vit_b12_mcg": 0.28, "folate_mcg": 0, "omega3_g": 0.03}
+    }
+  },
+  "branded_aliases": {
+    "kirkland_greek_yogurt": {"brand": "Kirkland Signature", "usda_ref": "greek_yogurt", "serving_g": 170.0},
+    "optimum_whey": {"brand": "Optimum Nutrition", "usda_ref": "whey_protein", "serving_g": 31.0},
+    "quaker_oats": {"brand": "Quaker", "usda_ref": "oats", "serving_g": 40.0},
+    "kirkland_peanut_butter": {"brand": "Kirkland Signature", "usda_ref": "peanut_butter", "serving_g": 32.0},
+    "dave_killer_bread": {"brand": "Dave's Killer Bread", "usda_ref": "sourdough_bread", "serving_g": 45.0},
+    "kerrygold_butter": {"brand": "Kerrygold", "usda_ref": "butter", "serving_g": 14.0},
+    "lindt_85": {"brand": "Lindt Excellence", "usda_ref": "dark_chocolate_85", "serving_g": 30.0},
+    "costco_rotisserie_chicken": {"brand": "Kirkland Signature", "usda_ref": "chicken_breast", "serving_g": 150.0},
+    "wild_planet_sardines": {"brand": "Wild Planet", "usda_ref": "sardines_canned", "serving_g": 85.0},
+    "bob_red_mill_flax": {"brand": "Bob's Red Mill", "usda_ref": "flaxseed", "serving_g": 15.0},
+    "pb": {"brand": "Alias", "usda_ref": "peanut_butter", "serving_g": 32.0},
+    "ev_olive_oil": {"brand": "Alias", "usda_ref": "olive_oil", "serving_g": 14.0},
+    "fairlife_milk": {
+      "brand": "Fairlife",
+      "serving_g": 240.0,
+      "per_100g": {"kcal": 50, "protein_g": 5.4, "carbs_g": 2.5, "fat_g": 1.9, "fiber_g": 0.0, "sugar_g": 2.5, "sodium_mg": 50, "potassium_mg": 154, "calcium_mg": 158, "iron_mg": 0.0, "magnesium_mg": 12, "zinc_mg": 0.5, "vit_a_mcg": 62, "vit_c_mg": 0, "vit_d_mcg": 1.5, "vit_e_mg": 0.0, "vit_k_mcg": 0.0, "vit_b12_mcg": 0.6, "folate_mcg": 5, "omega3_g": 0.04}
+    },
+    "rxbar_chocolate": {
+      "brand": "RXBAR",
+      "serving_g": 52.0,
+      "per_100g": {"kcal": 404, "protein_g": 23.1, "carbs_g": 44.2, "fat_g": 17.3, "fiber_g": 9.6, "sugar_g": 25.0, "sodium_mg": 500, "potassium_mg": 577, "calcium_mg": 96, "iron_mg": 3.5, "magnesium_mg": 96, "zinc_mg": 1.5, "vit_a_mcg": 0, "vit_c_mg": 0, "vit_d_mcg": 0, "vit_e_mg": 5.0, "vit_k_mcg": 0.0, "vit_b12_mcg": 0.3, "folate_mcg": 20, "omega3_g": 0.0}
+    },
+    "quest_bar": {
+      "brand": "Quest Nutrition",
+      "serving_g": 60.0,
+      "per_100g": {"kcal": 317, "protein_g": 35.0, "carbs_g": 36.7, "fat_g": 13.3, "fiber_g": 23.3, "sugar_g": 1.7, "sodium_mg": 367, "potassium_mg": 200, "calcium_mg": 200, "iron_mg": 1.2, "magnesium_mg": 60, "zinc_mg": 0.8, "vit_a_mcg": 0, "vit_c_mg": 0, "vit_d_mcg": 0, "vit_e_mg": 2.0, "vit_k_mcg": 0.0, "vit_b12_mcg": 0.4, "folate_mcg": 10, "omega3_g": 0.0}
+    },
+    "chobani_zero": {
+      "brand": "Chobani",
+      "serving_g": 170.0,
+      "per_100g": {"kcal": 35, "protein_g": 6.5, "carbs_g": 2.9, "fat_g": 0.0, "fiber_g": 0.6, "sugar_g": 0.0, "sodium_mg": 38, "potassium_mg": 130, "calcium_mg": 105, "iron_mg": 0.0, "magnesium_mg": 10, "zinc_mg": 0.4, "vit_a_mcg": 0, "vit_c_mg": 0, "vit_d_mcg": 0, "vit_e_mg": 0.0, "vit_k_mcg": 0.0, "vit_b12_mcg": 0.6, "folate_mcg": 5, "omega3_g": 0.0}
+    }
+  },
+  "recipes": {
+    "protein_oats": {
+      "name": "High-Protein Berry Oats",
+      "ingredients": [
+        {"slug": "oats", "grams": 80.0},
+        {"slug": "optimum_whey", "grams": 31.0},
+        {"slug": "blueberry", "grams": 100.0},
+        {"slug": "chia_seeds", "grams": 15.0}
+      ]
+    },
+    "salmon_bowl": {
+      "name": "Salmon Brown Rice Spinach Bowl",
+      "ingredients": [
+        {"slug": "salmon_atlantic", "grams": 170.0},
+        {"slug": "brown_rice", "grams": 180.0},
+        {"slug": "spinach", "grams": 60.0},
+        {"slug": "avocado", "grams": 80.0},
+        {"slug": "olive_oil", "grams": 10.0}
+      ]
+    },
+    "berry_smoothie": {
+      "name": "Greek Yogurt Whey Berry Smoothie",
+      "ingredients": [
+        {"slug": "kirkland_greek_yogurt", "grams": 170.0},
+        {"slug": "optimum_whey", "grams": 31.0},
+        {"slug": "blueberry", "grams": 100.0},
+        {"slug": "banana", "grams": 118.0},
+        {"slug": "bob_red_mill_flax", "grams": 15.0}
+      ]
+    },
+    "egg_avocado_toast": {
+      "name": "Eggs and Avocado on Sourdough",
+      "ingredients": [
+        {"slug": "egg", "grams": 150.0},
+        {"slug": "dave_killer_bread", "grams": 90.0},
+        {"slug": "avocado", "grams": 80.0},
+        {"slug": "tomato", "grams": 80.0}
+      ]
+    },
+    "steak_sweet_potato": {
+      "name": "Sirloin with Baked Sweet Potato and Broccoli",
+      "ingredients": [
+        {"slug": "beef_sirloin", "grams": 180.0},
+        {"slug": "sweet_potato", "grams": 220.0},
+        {"slug": "broccoli", "grams": 150.0},
+        {"slug": "kerrygold_butter", "grams": 14.0}
+      ]
+    }
+  }
+}
